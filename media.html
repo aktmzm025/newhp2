@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>미디어 - 게임 포털</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="common-auth.js"></script>
+</head>
+<body>
+    <!-- 헤더 네비게이션 -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🎮</span>
+                <span class="logo-text">GAME PORTAL</span>
+            </a>
+            
+            <nav class="nav">
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="game-info.html" class="nav-link">게임정보</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="gacha-shop.html" class="nav-link">갓챠샵</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="community.html" class="nav-link">커뮤니티</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="media.html" class="nav-link active">미디어</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="customer-service.html" class="nav-link">고객센터</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="auth-buttons">
+                <a href="#" class="auth-btn login-btn" id="loginBtn">로그인</a>
+                <a href="#" class="auth-btn signup-btn" id="signupBtn">회원가입</a>
+            </div>
+
+            <button class="mobile-menu-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 메인 컨텐츠 -->
+    <main class="main">
+        <!-- 페이지 헤더 -->
+        <section class="page-header media-header">
+            <div class="container">
+                <div class="page-header-content">
+                    <h1 class="page-title">🎬 미디어</h1>
+                    <p class="page-subtitle">게임의 아름다운 순간들을 감상하세요</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 미디어 컨텐츠 -->
+        <section class="content-section">
+            <div class="container">
+                <!-- 미디어 탭 -->
+                <div class="media-tabs">
+                    <button class="media-tab active" data-tab="screenshots">스크린샷</button>
+                    <button class="media-tab" data-tab="videos">동영상</button>
+                    <button class="media-tab" data-tab="artwork">아트워크</button>
+                    <button class="media-tab" data-tab="wallpapers">배경화면</button>
+                </div>
+
+                <!-- 스크린샷 섹션 -->
+                <div class="media-section active" id="screenshots">
+                    <h3>📸 게임 스크린샷</h3>
+                    <div class="media-gallery">
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">🏰</span>
+                                    <span>드래곤의 성</span>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">신규 던전 - 드래곤의 성</h4>
+                                <p class="media-description">웅장한 드래곤의 성에서 펼쳐지는 모험</p>
+                                <div class="media-meta">
+                                    <span>2025.08.20</span>
+                                    <span>1920x1080</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">⚔️</span>
+                                    <span>전투 장면</span>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">액션 전투 시스템</h4>
+                                <p class="media-description">박진감 넘치는 실시간 전투</p>
+                                <div class="media-meta">
+                                    <span>2025.08.18</span>
+                                    <span>1920x1080</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">🌟</span>
+                                    <span>마법 스킬</span>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">화려한 마법 스킬</h4>
+                                <p class="media-description">다양한 마법 효과와 스킬 시전</p>
+                                <div class="media-meta">
+                                    <span>2025.08.15</span>
+                                    <span>1920x1080</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">🏞️</span>
+                                    <span>오픈 월드</span>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">광활한 오픈 월드</h4>
+                                <p class="media-description">자유롭게 탐험할 수 있는 넓은 세계</p>
+                                <div class="media-meta">
+                                    <span>2025.08.12</span>
+                                    <span>1920x1080</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">👥</span>
+                                    <span>파티 플레이</span>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">멀티플레이 협동</h4>
+                                <p class="media-description">친구들과 함께하는 협력 플레이</p>
+                                <div class="media-meta">
+                                    <span>2025.08.10</span>
+                                    <span>1920x1080</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">🎨</span>
+                                    <span>캐릭터 커스터마이징</span>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">캐릭터 커스터마이징</h4>
+                                <p class="media-description">나만의 개성있는 캐릭터 만들기</p>
+                                <div class="media-meta">
+                                    <span>2025.08.08</span>
+                                    <span>1920x1080</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 동영상 섹션 -->
+                <div class="media-section" id="videos">
+                    <h3>🎥 게임 동영상</h3>
+                    <div class="media-gallery">
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">🎬</span>
+                                    <span>공식 트레일러</span>
+                                </div>
+                                <div class="play-overlay">
+                                    <button class="play-btn">▶</button>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">공식 론칭 트레일러</h4>
+                                <p class="media-description">EPIC ADVENTURE의 모든 것을 담은 공식 트레일러</p>
+                                <div class="media-meta">
+                                    <span>2025.08.25</span>
+                                    <span>2:30</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">🎮</span>
+                                    <span>게임플레이</span>
+                                </div>
+                                <div class="play-overlay">
+                                    <button class="play-btn">▶</button>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">게임플레이 영상</h4>
+                                <p class="media-description">실제 게임 플레이 장면을 담은 영상</p>
+                                <div class="media-meta">
+                                    <span>2025.08.20</span>
+                                    <span>15:42</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">🏰</span>
+                                    <span>던전 공략</span>
+                                </div>
+                                <div class="play-overlay">
+                                    <button class="play-btn">▶</button>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">드래곤의 성 공략 영상</h4>
+                                <p class="media-description">신규 던전 완벽 공략 가이드</p>
+                                <div class="media-meta">
+                                    <span>2025.08.18</span>
+                                    <span>8:15</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">🔥</span>
+                                    <span>하이라이트</span>
+                                </div>
+                                <div class="play-overlay">
+                                    <button class="play-btn">▶</button>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">베스트 플레이 모음</h4>
+                                <p class="media-description">플레이어들의 환상적인 플레이 모음집</p>
+                                <div class="media-meta">
+                                    <span>2025.08.15</span>
+                                    <span>5:30</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 아트워크 섹션 -->
+                <div class="media-section" id="artwork">
+                    <h3>🎨 컨셉 아트워크</h3>
+                    <div class="media-gallery">
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">🖼️</span>
+                                    <span>캐릭터 디자인</span>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">드래곤 슬레이어 컨셉 아트</h4>
+                                <p class="media-description">전설의 영웅 초기 디자인 스케치</p>
+                                <div class="media-meta">
+                                    <span>2025.08.20</span>
+                                    <span>컨셉 아트</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">🏰</span>
+                                    <span>환경 디자인</span>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">드래곤의 성 환경 아트</h4>
+                                <p class="media-description">웅장한 성곽의 디테일한 설계도</p>
+                                <div class="media-meta">
+                                    <span>2025.08.18</span>
+                                    <span>환경 아트</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">🐉</span>
+                                    <span>몬스터 디자인</span>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">고대 드래곤 컨셉</h4>
+                                <p class="media-description">최종 보스 드래곤의 초기 디자인</p>
+                                <div class="media-meta">
+                                    <span>2025.08.15</span>
+                                    <span>크리처 아트</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 배경화면 섹션 -->
+                <div class="media-section" id="wallpapers">
+                    <h3>🖥️ 공식 배경화면</h3>
+                    <div class="media-gallery">
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">🌅</span>
+                                    <span>4K 배경화면</span>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">메인 로고 배경화면</h4>
+                                <p class="media-description">공식 로고가 포함된 고해상도 배경화면</p>
+                                <div class="media-meta">
+                                    <span>2025.08.25</span>
+                                    <span>3840x2160</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">⚔️</span>
+                                    <span>캐릭터 배경화면</span>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">드래곤 슬레이어 배경화면</h4>
+                                <p class="media-description">전설의 영웅을 주인공으로 한 배경화면</p>
+                                <div class="media-meta">
+                                    <span>2025.08.20</span>
+                                    <span>3840x2160</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <div class="media-placeholder">
+                                    <span class="media-placeholder-icon">🌄</span>
+                                    <span>풍경 배경화면</span>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <h4 class="media-title">환상의 대륙 풍경</h4>
+                                <p class="media-description">게임 속 아름다운 풍경을 담은 배경화면</p>
+                                <div class="media-meta">
+                                    <span>2025.08.18</span>
+                                    <span>3840x2160</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>게임 포털</h4>
+                    <p>최고의 게임 경험을 제공합니다</p>
+                </div>
+                <div class="footer-section">
+                    <h4>지원</h4>
+                    <a href="#">FAQ</a>
+                    <a href="customer-service.html">고객센터</a>
+                    <a href="#">버그 신고</a>
+                </div>
+                <div class="footer-section">
+                    <h4>커뮤니티</h4>
+                    <a href="community.html">공식 포럼</a>
+                    <a href="#">디스코드</a>
+                    <a href="#">유튜브</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Game Portal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 기본 스크립트들
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        mobileToggle.addEventListener('click', function() {
+            this.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        const loginBtn = document.getElementById('loginBtn');
+        const signupBtn = document.getElementById('signupBtn');
+
+        loginBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('로그인 페이지로 이동합니다.\n(현재는 데모 버전입니다)');
+        });
+
+        signupBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('회원가입 페이지로 이동합니다.\n(현재는 데모 버전입니다)');
+        });
+
+        // 미디어 탭 전환
+        const mediaTabs = document.querySelectorAll('.media-tab');
+        const mediaSections = document.querySelectorAll('.media-section');
+
+        mediaTabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                const targetTab = this.dataset.tab;
+                
+                // 모든 탭 비활성화
+                mediaTabs.forEach(t => t.classList.remove('active'));
+                mediaSections.forEach(section => section.classList.remove('active'));
+                
+                // 선택된 탭 활성화
+                this.classList.add('active');
+                document.getElementById(targetTab).classList.add('active');
+            });
+        });
+
+        // 미디어 아이템 클릭
+        const mediaItems = document.querySelectorAll('.media-item');
+        mediaItems.forEach(item => {
+            item.addEventListener('click', function() {
+                const title = this.querySelector('.media-title').textContent;
+                alert(`"${title}"을(를) 확인합니다.\n(현재는 데모 버전입니다)`);
+            });
+        });
+
+        // 동영상 재생 버튼
+        const playBtns = document.querySelectorAll('.play-btn');
+        playBtns.forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const title = this.closest('.media-item').querySelector('.media-title').textContent;
+                alert(`"${title}" 동영상을 재생합니다.\n(현재는 데모 버전입니다)`);
+            });
+        });
+
+        // 스크롤 효과
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
